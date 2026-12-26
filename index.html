@@ -14,7 +14,7 @@
 :root[data-theme="dark"]{--bg:#0f1320;--card:#181e30;--fg:#e8ebf5;--mut:#9aa4bf;--line:#2a3249;--ac:#93a2ff;--on:#0f1320;color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,sans-serif}
-.w{max-width:1040px;margin:auto;padding-block:56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.w{max-width:1040px;margin:auto;padding-block:0 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 h1,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
 h1{font-size:clamp(3rem,10vw,6rem);letter-spacing:-.03em}
 header p{max-width:60ch;color:var(--mut);font-size:1.1rem}
@@ -34,13 +34,34 @@ li{font-size:12px;border:1px solid var(--line);border-radius:4px;padding:2px 8px
 .lock{font-size:13px;color:var(--mut)}
 a:focus-visible,button:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
 footer{margin-top:48px;color:var(--mut)}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:20px;padding:12px 0;font-weight:600;font-size:14px}
+.top a{text-decoration:none;color:var(--fg)}
+header.hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center;padding:64px 0}
+.photo{width:clamp(180px,26vw,280px);aspect-ratio:1;border-radius:50% 50% 12px 50%;background:var(--ac);color:var(--on);display:grid;place-items:center;font:700 4.5rem "Bricolage Grotesque",system-ui,sans-serif;overflow:hidden;position:relative}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.roles{margin:18px 0}
+.roles li{font-size:14px;color:var(--fg);background:var(--card);padding:4px 12px;border-radius:99px}
+h2{font:700 clamp(1.8rem,5vw,2.4rem)/1.1 "Bricolage Grotesque",system-ui,sans-serif;margin:64px 0 20px;scroll-margin-top:70px}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:0 32px}
+.sk div{border-top:2px solid var(--fg);padding:14px 0 22px}
+.sk p{margin:6px 0 0;color:var(--mut)}
+.xp{margin:0;display:grid;gap:18px}
+.xp div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:6px 24px;border-bottom:1px solid var(--line);padding-bottom:18px}
+.xp dt{font-weight:600}.xp dd{margin:0;color:var(--mut)}
+@media (max-width:640px){header.hero{grid-template-columns:minmax(0,1fr);padding:40px 0}.photo{order:-1}.xp div{grid-template-columns:minmax(0,1fr)}}
 </style>
-<div class="w"><header><h1>Arthur Reis</h1>
-<p>Crio jogos para navegador, plataformas web e apps. Aqui estão meus projetos, dos que já estão no ar aos que ainda estou construindo.</p>
-<a href="https://github.com/arthurreis65123-cell">github.com/arthurreis65123-cell</a></header>
-<nav aria-label="Filtrar projetos"><button data-f="" aria-pressed="true">Todos</button><button data-f="jogos" aria-pressed="false">Jogos</button><button data-f="plataformas" aria-pressed="false">Plataformas</button><button data-f="apps" aria-pressed="false">Apps e protótipos</button></nav>
+<div class="w"><nav class="top" aria-label="Seções"><a href="#atuacao">Atuação</a><a href="#experiencia">Experiência</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></nav>
+<header class="hero"><div><h1>Arthur Reis</h1>
+<ul class="roles"><li>Engenheiro de Software</li><li>Designer Gráfico</li><li>Marketing Digital</li></ul>
+<p>Crio websites e aplicativos do visual ao servidor. Uso inteligência artificial para ganhar agilidade e desenvolvo o back-end manualmente, com foco em segurança.</p>
+<div class="links"><a class="btn" href="#projetos">Ver projetos</a><a class="btn ghost" href="https://github.com/arthurreis65123-cell">GitHub</a></div></div>
+<div class="photo" aria-label="Foto de Arthur Reis">AR<img src="foto.jpg" alt="Foto de Arthur Reis" onerror="this.remove()"></div></header>
+<h2 id="atuacao">O que eu faço</h2><div class="sk"><div><h3>Engenharia de software</h3><p>Websites, plataformas, jogos e aplicativos, da ideia à publicação.</p></div><div><h3>Back-end manual</h3><p>Regras de negócio e APIs desenvolvidas manualmente, com atenção a login, permissões e proteção de dados.</p></div><div><h3>Design gráfico</h3><p>Identidade visual e interfaces pensadas para quem vai usar.</p></div><div><h3>Marketing digital</h3><p>Presença online para apresentar e divulgar produtos.</p></div><div><h3>Inteligência artificial</h3><p>IA no processo de criação e desenvolvimento, para entregar com mais agilidade.</p></div></div>
+<h2 id="experiencia">Experiência em projetos</h2><dl class="xp"><div><dt>Back-end e segurança</dt><dd>Autenticação, permissões de equipe e controle de sessão no EasyFans; login com token e auditoria no Data Consult.</dd></div><div><dt>Integrações</dt><dd>Mercado Pago e verificação de identidade com Didit no EasyFans; Supabase no Gaste Mais.</dd></div><div><dt>Web</dt><dd>Jogos e sites publicados na Vercel, como Gaste Mais e O Chapéu Seletor.</dd></div><div><dt>Aplicativos</dt><dd>Protótipo Android em Kotlin com Jetpack Compose e back-end em Node.js no Buynow.</dd></div></dl>
+<h2 id="projetos">Projetos</h2>
+<nav style="margin-top:0" aria-label="Filtrar projetos"><button data-f="" aria-pressed="true">Todos</button><button data-f="jogos" aria-pressed="false">Jogos</button><button data-f="plataformas" aria-pressed="false">Plataformas</button><button data-f="apps" aria-pressed="false">Apps e protótipos</button></nav>
 <main class="g"><article data-k="jogos"><p class="st">No ar</p><h3>Gaste Mais</h3><p>Jogo de paródia em que você precisa zerar uma fortuna em 24 turnos, com compras, bolsa de valores, empresas, gacha de cartões, contas e ranking.</p><ul><li>HTML e JavaScript</li><li>Supabase</li><li>Vercel</li></ul><div class="links"><a class="btn" href="https://gaste-mais.vercel.app">Abrir no ar</a><a class="btn ghost" href="https://github.com/arthurreis65123-cell/gaste-mais">Ver código</a></div></article><article data-k="jogos"><p class="st">No ar</p><h3>O Chapéu Seletor</h3><p>Projeto de fã: um quiz de seis situações define sua casa de Hogwarts e leva à cerimônia da varinha, onde as respostas mudam o resultado.</p><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Vercel</li></ul><div class="links"><a class="btn" href="https://chapeu-seletor-self.vercel.app">Abrir no ar</a><a class="btn ghost" href="https://github.com/arthurreis65123-cell/chapeu-seletor">Ver código</a></div></article><article data-k="jogos"><p class="st">Jogo web</p><h3>Project Gacha</h3><p>Invocação de personagens e itens com coleções, loja, arena PvP, ligas, torre de 500 andares e presentes diários.</p><ul><li>HTML e JavaScript</li><li>API na Azure</li><li>GitHub Actions</li></ul><div class="links"><a class="btn ghost" href="https://github.com/arthurreis65123-cell/project-gacha">Ver código</a></div></article><article data-k="jogos"><p class="st">Em desenvolvimento</p><h3>Monster RPG</h3><p>RPG de navegador, projeto de fã de Pokémon, com captura, batalhas por turnos, evolução, trocas entre jogadores e chat global.</p><ul><li>JavaScript</li><li>Node.js</li><li>PostgreSQL</li><li>Render</li></ul><div class="links"><span class="lock">Código privado</span></div></article><article data-k="plataformas"><p class="st">Em desenvolvimento</p><h3>EasyFans</h3><p>Plataforma de assinaturas para criadores, com login, gestão de equipe e permissões, verificação de identidade e pagamentos.</p><ul><li>TypeScript</li><li>React</li><li>Neon</li><li>Mercado Pago</li><li>Didit</li><li>Testes</li></ul><div class="links"><span class="lock">Código privado</span></div></article><article data-k="plataformas"><p class="st">Versão 0.2</p><h3>Data Consult</h3><p>Painel de consultas e validações (CEP, DDD, telefone, formato de placa) com perfis de acesso e auditoria. Não consulta dados pessoais de terceiros.</p><ul><li>React</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker</li></ul><div class="links"><span class="lock">Código privado</span></div></article><article data-k="apps"><p class="st">Protótipo</p><h3>Buynow</h3><p>App Android de marketplace com lojas, pedidos e acompanhamento de entrega, ligado a um backend próprio. Os pagamentos são simulados.</p><ul><li>Kotlin</li><li>Jetpack Compose</li><li>Node.js</li><li>PostgreSQL</li></ul><div class="links"><a class="btn ghost" href="https://github.com/arthurreis65123-cell/Buynow">Ver código</a></div></article><article data-k="apps"><p class="st">Protótipo</p><h3>AutoScan Intelligence</h3><p>Interface para diagnóstico automotivo de várias marcas: cadastro de veículos, sessões, relatório técnico e dois idiomas. Usa dados demonstrativos.</p><ul><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>Vite</li></ul><div class="links"><a class="btn ghost" href="https://github.com/arthurreis65123-cell/Scanner-Automotive">Ver código</a></div></article><article data-k="plataformas"><p class="st">Planejado</p><h3>Linkeasy</h3><p>Página de links no estilo Linktree. O repositório já foi criado e o código ainda vai ser publicado.</p><ul><li>Ideia em andamento</li></ul><div class="links"><a class="btn ghost" href="https://github.com/arthurreis65123-cell/linkeasy">Ver código</a></div></article></main>
-<footer>Contato e outros projetos pelo GitHub.</footer></div>
+<footer><h2 id="contato">Vamos conversar</h2><p>Fale comigo pelo <a href="https://github.com/arthurreis65123-cell">GitHub</a>.</p></footer></div>
 <script>
 const b=[...document.querySelectorAll('button[data-f]')];
 b.forEach(x=>x.onclick=()=>{b.forEach(y=>y.setAttribute('aria-pressed',y===x));document.querySelectorAll('article').forEach(a=>a.hidden=!!x.dataset.f&&a.dataset.k!==x.dataset.f)});
