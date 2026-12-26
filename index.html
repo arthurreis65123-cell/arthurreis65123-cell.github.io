@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+<title>Arthur Reis, portfólio</title>
+<meta name="claude:search" content="Portfólio de projetos de Arthur Reis: jogos web, plataformas e apps, com links e tecnologias usadas. Permite filtrar por categoria.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Inter:wght@400;600&display=swap">
+<style>
+/* layout: nome grande, filtros, grade de cartões */
+:root{--bg:#eef1f6;--card:#fff;--fg:#141a2a;--mut:#56607a;--line:#d3d9e6;--ac:#2f46d6;--on:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1320;--card:#181e30;--fg:#e8ebf5;--mut:#9aa4bf;--line:#2a3249;--ac:#93a2ff;--on:#0f1320;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1320;--card:#181e30;--fg:#e8ebf5;--mut:#9aa4bf;--line:#2a3249;--ac:#93a2ff;--on:#0f1320;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,sans-serif}
+.w{max-width:1040px;margin:auto;padding-block:56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(3rem,10vw,6rem);letter-spacing:-.03em}
+header p{max-width:60ch;color:var(--mut);font-size:1.1rem}
+a{color:var(--ac)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:36px 0 20px}
+button{font:600 14px Inter,system-ui,sans-serif;padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--fg);cursor:pointer}
+button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:12px;min-width:0}
+article p{margin:0}h3{font-size:1.6rem}
+.st{font-size:13px;font-weight:600;color:var(--ac)}
+ul{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+li{font-size:12px;border:1px solid var(--line);border-radius:4px;padding:2px 8px;color:var(--mut)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px;align-items:center}
+.btn{font-size:14px;font-weight:600;text-decoration:none;padding:7px 14px;border-radius:6px;background:var(--ac);color:var(--on);border:1px solid var(--ac)}
+.ghost{background:none;color:var(--ac)}
+.lock{font-size:13px;color:var(--mut)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+footer{margin-top:48px;color:var(--mut)}
+</style>
+<div class="w"><header><h1>Arthur Reis</h1>
+<p>Crio jogos para navegador, plataformas web e apps. Aqui estão meus projetos, dos que já estão no ar aos que ainda estou construindo.</p>
+<a href="https://github.com/arthurreis65123-cell">github.com/arthurreis65123-cell</a></header>
+<nav aria-label="Filtrar projetos"><button data-f="" aria-pressed="true">Todos</button><button data-f="jogos" aria-pressed="false">Jogos</button><button data-f="plataformas" aria-pressed="false">Plataformas</button><button data-f="apps" aria-pressed="false">Apps e protótipos</button></nav>
+<main class="g"><article data-k="jogos"><p class="st">No ar</p><h3>Gaste Mais</h3><p>Jogo de paródia em que você precisa zerar uma fortuna em 24 turnos, com compras, bolsa de valores, empresas, gacha de cartões, contas e ranking.</p><ul><li>HTML e JavaScript</li><li>Supabase</li><li>Vercel</li></ul><div class="links"><a class="btn" href="https://gaste-mais.vercel.app">Abrir no ar</a><a class="btn ghost" href="https://github.com/arthurreis65123-cell/gaste-mais">Ver código</a></div></article><article data-k="jogos"><p class="st">No ar</p><h3>O Chapéu Seletor</h3><p>Projeto de fã: um quiz de seis situações define sua casa de Hogwarts e leva à cerimônia da varinha, onde as respostas mudam o resultado.</p><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Vercel</li></ul><div class="links"><a class="btn" href="https://chapeu-seletor-self.vercel.app">Abrir no ar</a><a class="btn ghost" href="https://github.com/arthurreis65123-cell/chapeu-seletor">Ver código</a></div></article><article data-k="jogos"><p class="st">Jogo web</p><h3>Project Gacha</h3><p>Invocação de personagens e itens com coleções, loja, arena PvP, ligas, torre de 500 andares e presentes diários.</p><ul><li>HTML e JavaScript</li><li>API na Azure</li><li>GitHub Actions</li></ul><div class="links"><a class="btn ghost" href="https://github.com/arthurreis65123-cell/project-gacha">Ver código</a></div></article><article data-k="jogos"><p class="st">Em desenvolvimento</p><h3>Monster RPG</h3><p>RPG de navegador, projeto de fã de Pokémon, com captura, batalhas por turnos, evolução, trocas entre jogadores e chat global.</p><ul><li>JavaScript</li><li>Node.js</li><li>PostgreSQL</li><li>Render</li></ul><div class="links"><span class="lock">Código privado</span></div></article><article data-k="plataformas"><p class="st">Em desenvolvimento</p><h3>EasyFans</h3><p>Plataforma de assinaturas para criadores, com login, gestão de equipe e permissões, verificação de identidade e pagamentos.</p><ul><li>TypeScript</li><li>React</li><li>Neon</li><li>Mercado Pago</li><li>Didit</li><li>Testes</li></ul><div class="links"><span class="lock">Código privado</span></div></article><article data-k="plataformas"><p class="st">Versão 0.2</p><h3>Data Consult</h3><p>Painel de consultas e validações (CEP, DDD, telefone, formato de placa) com perfis de acesso e auditoria. Não consulta dados pessoais de terceiros.</p><ul><li>React</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker</li></ul><div class="links"><span class="lock">Código privado</span></div></article><article data-k="apps"><p class="st">Protótipo</p><h3>Buynow</h3><p>App Android de marketplace com lojas, pedidos e acompanhamento de entrega, ligado a um backend próprio. Os pagamentos são simulados.</p><ul><li>Kotlin</li><li>Jetpack Compose</li><li>Node.js</li><li>PostgreSQL</li></ul><div class="links"><a class="btn ghost" href="https://github.com/arthurreis65123-cell/Buynow">Ver código</a></div></article><article data-k="apps"><p class="st">Protótipo</p><h3>AutoScan Intelligence</h3><p>Interface para diagnóstico automotivo de várias marcas: cadastro de veículos, sessões, relatório técnico e dois idiomas. Usa dados demonstrativos.</p><ul><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>Vite</li></ul><div class="links"><a class="btn ghost" href="https://github.com/arthurreis65123-cell/Scanner-Automotive">Ver código</a></div></article><article data-k="plataformas"><p class="st">Planejado</p><h3>Linkeasy</h3><p>Página de links no estilo Linktree. O repositório já foi criado e o código ainda vai ser publicado.</p><ul><li>Ideia em andamento</li></ul><div class="links"><a class="btn ghost" href="https://github.com/arthurreis65123-cell/linkeasy">Ver código</a></div></article></main>
+<footer>Contato e outros projetos pelo GitHub.</footer></div>
+<script>
+const b=[...document.querySelectorAll('button[data-f]')];
+b.forEach(x=>x.onclick=()=>{b.forEach(y=>y.setAttribute('aria-pressed',y===x));document.querySelectorAll('article').forEach(a=>a.hidden=!!x.dataset.f&&a.dataset.k!==x.dataset.f)});
+</script>
+</html>
